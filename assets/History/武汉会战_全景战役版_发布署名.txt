@@ -1,0 +1,32 @@
+﻿武汉会战　1938 年 6 月至 10 月
+
+音乐
+'Legionnaire' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+https://www.scottbuckley.com.au/library/legionnaire-2022/
+https://creativecommons.org/licenses/by/4.0/
+2022 remaster. Excerpt edited, faded and mixed with sound effects.
+音效来自 Mixkit
+https://mixkit.co/free-sound-effects/
+https://mixkit.co/license/
+
+历史照片
+抗日战争纪念网收录
+《全面抗战之武汉会战》
+https://www.krzzjn.com/show-1209-75762.html
+《中国抗日战争图鉴》正面战场的防御作战（五）
+https://www.krzzjn.com/show-1719-113791.html
+《武汉会战》湖北抗战老照片
+https://www.krzzjn.com/show-1209-102675.html
+历史照片按图录编排，保留原始人物和场景。动画包括裁切、黑白调色、清晰度调整、前后景分层、摄影机运动与烟雾合成。未使用 AI 生成的照片。部分照片的确切拍摄日期、地点和摄影者未能核实。日期标注指叙述的战事，声效为后期制作。
+
+战史
+国家档案局 · 中国第二历史档案馆《浴血奋战——档案里的中国抗战》第十四集
+https://www.saac.gov.cn/zt/2014-09/03/content_65308.htm
+无锡市档案史志馆《盘点：抗战十大经典战役——武汉会战》
+https://daj.wuxi.gov.cn/doc/2015/08/06/2427003.shtml
+
+战役图
+Terrain Tiles by Mapzen, USGS / NASA
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+https://registry.opendata.aws/terrain-tiles/
+按现代地形数据绘制。灰蓝与暗红色块概括中日双方战线态势，浅色箭头表示中方行动，红色箭头表示日军进攻。战线、铁路、道路、水系及部队位置经过简化，不表示逐日精确控制范围。青天白日徽章为黑白动画重绘。

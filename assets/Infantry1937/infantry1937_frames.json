@@ -1,0 +1,35 @@
+{
+  "format": "M1937UNIT2",
+  "source": "C:\\Users\\ZhenJiuZhe\\Documents\\Codex\\2026-12-17\\1937\\outputs\\Infantry1937_Baked\\Infantry1937.glb",
+  "sha256": {
+    "Infantry1937.glb": "aef2ecae68022ec7201ed2a69caa246fffd1823017892e1ced9a16e6323d0798",
+    "Infantry_BaseColor.png": "721354bdfb16465be4bd6d406276bdbe3e9176e38cf827e5b783190a8f597b92",
+    "Infantry_ORM.png": "e9bd376a9fc08255b6ac3f1b5fbea55ef26572c9a91e87738715bc376244bf98"
+  },
+  "base_color": "sRGB",
+  "material": "ORM",
+  "texture_size": [
+    2048,
+    1024
+  ],
+  "animation": "Walk_InPlace",
+  "loop": true,
+  "duration_seconds": 1.0666667222976685,
+  "fps": 30,
+  "frames": 32,
+  "vertices_per_frame": 48829,
+  "triangles_per_frame": 57121,
+  "axes": "Y up, +Z forward",
+  "bounds": {
+    "min": [
+      -0.3297294680878954,
+      -0.0009143275319299036,
+      -0.4604390636185275
+    ],
+    "max": [
+      0.32947902198119844,
+      1.7378395649060085,
+      0.5731862982339229
+    ]
+  }
+}

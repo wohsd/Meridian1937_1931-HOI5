@@ -1,0 +1,96 @@
+{
+  "format": "M1937UNIT3",
+  "source": "C:\\Users\\ZhenJiuZhe\\Documents\\Codex\\2026-12-17\\1937\\outputs\\Infantry1937_Shoulder\\Infantry1937_Shoulder.glb",
+  "sha256": {
+    "Infantry1937_Shoulder.glb": "6176b5167429d7180d846f87b348bd9a01179031d1fe1cfb094a19fa98dadd5f",
+    "Infantry_BaseColor.png": "721354bdfb16465be4bd6d406276bdbe3e9176e38cf827e5b783190a8f597b92",
+    "Infantry_ORM.png": "e9bd376a9fc08255b6ac3f1b5fbea55ef26572c9a91e87738715bc376244bf98",
+    "Walnut_BaseColor.png": "4fdcbce3f14c142feb6d6722dc5863b2371b2bce9b1c508f282ef55a9add91c7",
+    "Walnut_ORM.png": "115ee1c652e6cd84602d7c868aabaea97390b2f95f27269153801b2c70dc8c4c",
+    "Walnut_Normal.png": "0a4392904be2279a68a72051c287efbda4eb15fb9d619ffc58262daf62b542b7",
+    "Steel_BaseColor.png": "21790e60afca0702bb28b8fd605d1706fa12d46618bd026cf1aa830e92279ab6",
+    "Steel_ORM.png": "25a4ef9a284c0419366d84e2e3f953974d3881f3b59a05096c3397430a51cb8d",
+    "Steel_Normal.png": "3d8f1329ed796c5a5399f0ef8dfcf665b195a78752a7790442556925ae4fb0f4",
+    "Carry_Leather.png": "0c49e0cc64ff8d5a320e59c5dc2ed39a048f5582b0c25ff2b610517215315ab5"
+  },
+  "sections": [
+    {
+      "node": "Infantry1937",
+      "material": "M_Infantry1937",
+      "vertices": 42749,
+      "triangles": 57121,
+      "texture_size": [
+        2048,
+        1024
+      ]
+    },
+    {
+      "node": "Hanyang88",
+      "material": "Walnut",
+      "vertices": 2462,
+      "triangles": 4410,
+      "texture_size": [
+        1024,
+        256
+      ]
+    },
+    {
+      "node": "Hanyang88",
+      "material": "Steel",
+      "vertices": 19111,
+      "triangles": 12290,
+      "texture_size": [
+        512,
+        384
+      ]
+    },
+    {
+      "node": "Leather_Sling",
+      "material": "Carry • Saddle leather",
+      "vertices": 2960,
+      "triangles": 4948,
+      "texture_size": [
+        256,
+        2048
+      ]
+    },
+    {
+      "node": "Leather_Sling",
+      "material": "Carry • Aged brass",
+      "vertices": 1122,
+      "triangles": 1704,
+      "texture_size": [
+        2,
+        2
+      ]
+    }
+  ],
+  "animation": "Carry_Hanyang88_5s",
+  "fps": 30,
+  "source_frames": 150,
+  "frames": 30,
+  "duration_seconds": 1.0,
+  "loop": true,
+  "bones": 52,
+  "March_Grip_R": 1,
+  "max_contact_distances": {
+    "upper_ring_mm": 3.537,
+    "lower_ring_mm": 2.387,
+    "right_grip_mm": 6.948
+  },
+  "root_motion": false,
+  "vertices_per_frame": 68404,
+  "triangles_per_frame": 80473,
+  "bounds": {
+    "min": [
+      -0.35789123162971714,
+      -5.0321956212543264e-05,
+      -0.4598363836328365
+    ],
+    "max": [
+      0.3367668762152541,
+      1.8792805206154477,
+      0.5729098714118995
+    ]
+  }
+}

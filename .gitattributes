@@ -1,0 +1,4 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+/Meridian1937_1931.exe filter=lfs diff=lfs merge=lfs -text
+/assets/History/武汉会战_全景战役版_1938.mp4 filter=lfs diff=lfs merge=lfs -text
